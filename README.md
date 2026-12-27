@@ -50,32 +50,9 @@ A React + Vite + Tailwind CSS v4 payroll management application built for Philip
 
 ## Getting Started
 
-### Prerequisites
-- **Node.js** (v18 or higher recommended)
-- **npm**
-
-> **Windows PowerShell note:** If script execution policy blocks `npm.ps1`, use `npm.cmd` instead (for example, `npm.cmd install`, `npm.cmd run dev`, `npm.cmd test`, `npm.cmd run build`).
-
-### Installation
-```bash
-npm install
-```
-
-### Development Server
-```bash
-npm run dev
-```
-
-### Run Payroll Math Verification Tests
-```bash
-npm test
-```
-
-### Production Build & Preview
-```bash
-npm run build
-npm run preview
-```
+### (Zero Installation)
+1. Go to the **[Releases](../../releases)** page and download **`PayFlow-PH-Offline.html`**.
+2. Double-click the downloaded file to open PayFlow directly in Chrome, Edge, or any modern browser—no installation or internet required.
 
 ## Project Structure
 
