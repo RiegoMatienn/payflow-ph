@@ -40,3 +40,6 @@ Thumbs.db
 ehthumbs.db
 Desktop.ini
 .DS_Store
+
+# Design Mockups / Prototype Exports
+stitch-ui/
