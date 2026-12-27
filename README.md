@@ -1,4 +1,4 @@
-# PayFlow — Offline-First Philippine Payroll Suite
+# PayFlow — Offline Philippine-based Payroll Suite
 
 **PayFlow** is a lightweight, browser-based Philippine payroll management web application built for micro-businesses, SMEs, and freelance teams. It automates **2026 Philippine statutory compliance** (SSS, PhilHealth, Pag-IBIG, TRAIN Law withholding tax, and DOLE Labor Code overtime/holiday rules) while operating 100% offline via local browser storage (`localStorage`).
 
@@ -26,12 +26,13 @@
 
 ### 3. Pay Run Management, Payslips & Exports
 * **Per-Period Locking:** Manage multiple semi-monthly cutoffs independently (`Draft` vs. `Approved & Locked`) with rule snapshots preserved on finalized runs.
+* **Company & Employee Profiles:** Customizable company profile (name, branch, address, TIN, SSS/PhilHealth/Pag-IBIG employer numbers) and compressed profile avatars for both the company and individual employees.
 * **Printable PDF Paystubs:** Clean, itemized paystubs displaying company branding, employee avatar, earnings breakdown, Regular SS vs. MPF split, employer shares, and year-to-date 13th-month accrual.
 * **Multi-Format CSV Exports:**
   * **Bank Payroll Batch CSV** (Employee Name, Account Details, Net Payout)
   * **Government Remittance Register CSV** (SSS, EC, PhilHealth, Pag-IBIG EE/ER shares)
   * **BIR 1601-C Withholding Summary CSV**
-* **Offline Data Portability:** One-click **Export Backup JSON** and **Import Backup JSON** to safeguard records across devices, plus automatic `<canvas>` image compression for company logos and employee profile photos.
+* **Offline Data Portability:** One-click **Export Backup JSON** and **Import Backup JSON** to safeguard records across devices.
 
 ---
 
