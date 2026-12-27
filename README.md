@@ -3,6 +3,28 @@
 
 A React + Vite + Tailwind CSS v4 payroll management application built for Philippine semi-monthly pay runs. It runs 100% client-side in the browser using `localStorage` persistence and includes verified 2026 statutory calculation rules, printable PDF paystubs, multi-format CSV exports, and local JSON backup/restore.
 
+
+## PayFlow in Action
+
+### Pay Run Overview & Employer Remittance KPIs
+![Pay Run Overview Tab](docs/screenshots/Pay%20Run%20Overview%20Tab.jpg)
+
+### Employees Management & Per-Employee Overrides
+![Employees Tab](docs/screenshots/Employees%20Tab.jpg)
+
+### 2026 Statutory Deduction Rules
+![Deduction Rules Tab](docs/screenshots/Deduction%20Rules%20tab.jpg)
+
+### Quick Payroll Rule Tester
+![Quick Payroll Rule Tester](docs/screenshots/Quick%20Payroll%20Rule%20Tester.jpg)
+
+### Pay Run History & Audit Trail
+![History Tab](docs/screenshots/History%20Tab.jpg)
+
+### Company Profile, Branding & JSON Backup Settings
+![Company Profile](docs/screenshots/Company%20Profile.jpg)
+
+
 ## Key Features
 
 ### 2026 Philippine Statutory & DOLE Calculation Engine
