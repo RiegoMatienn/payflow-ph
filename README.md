@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # PayFlow — 2026 Philippine Payroll Suite
 
 A React + Vite + Tailwind CSS v4 payroll management application built for Philippine semi-monthly pay runs. It runs 100% client-side in the browser using `localStorage` persistence and includes verified 2026 statutory calculation rules, printable PDF paystubs, multi-format CSV exports, and local JSON backup/restore.
