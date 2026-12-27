@@ -49,7 +49,6 @@ A React + Vite + Tailwind CSS v4 payroll management application built for Philip
 - **Lightweight UI Feedback:** Built-in CSS transitions for modals, drawers, expandable rows, and auto-dismissing bottom-right toast notifications.
 
 ## Getting Started
-
 ### (Zero Installation)
 1. Go to the **[Releases](../../releases)** page and download **`PayFlow-PH-Offline.html`**.
 2. Double-click the downloaded file to open PayFlow directly in Chrome, Edge, or any modern browser—no installation or internet required.
